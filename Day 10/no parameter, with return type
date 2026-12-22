@@ -1,0 +1,20 @@
+#no parameter, with return type
+
+def oddeven():
+
+    number = 10
+
+    if number % 2 == 0:
+        return "Even Number"
+    else:
+        return "Odd Number"
+
+
+result = oddeven()
+print(result)
+
+result = oddeven()
+print(result)
+
+result = oddeven()
+print(result)
