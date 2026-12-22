@@ -1,0 +1,17 @@
+#no parameter, no return type
+
+def addition():
+    
+    a=10
+    b=20
+    c=a+b
+    print("result is",c)
+
+
+addition()
+
+
+addition()
+
+
+addition()
