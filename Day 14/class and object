@@ -1,0 +1,66 @@
+class student:
+
+    def getdetails(self):
+
+        self.name = "Abi"
+        self.age = 20
+        self.course = "BCA"
+
+
+    def displaydetails(self):
+
+        print("Student name is", self.name)
+        print("Student age is", self.age)
+        print("Student course is", self.course)
+
+
+std1=student()
+std1.getdetails()
+std1.displaydetails()
+
+
+
+
+class employee:
+
+    def getdetails(self):
+
+        self.empid = 101
+        self.empname = "Arun"
+        self.salary = 25000
+
+
+    def displaydetails(self):
+
+        print("employee ID is", self.empid)
+        print("employee name is", self.empname)
+        print("employee salary is", self.salary)
+
+
+emp1=employee()
+emp1.getdetails()
+emp1.displaydetails()
+
+
+
+
+
+class product:
+
+    def getdetails(self):
+
+        self.productid = 101
+        self.productname = "Laptop"
+        self.productcost = 45000
+
+
+    def displaydetails(self):
+
+        print("Product ID is", self.productid)
+        print("Product name is", self.productname)
+        print("Product cost is", self.productcost)
+
+
+p1=product()
+p1.getdetails()
+p1.displaydetails()
