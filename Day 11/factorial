@@ -1,0 +1,15 @@
+def factorial(number):
+
+    if number == 1:
+        return 1
+    else:
+        result = number * factorial(number-1)
+
+    return result
+
+
+number = 5
+
+result = factorial(number)
+
+print("factorial is", result)
