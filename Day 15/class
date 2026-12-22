@@ -1,0 +1,32 @@
+class student:
+
+    def getdetails(self):
+
+        self.rollno = int(input("Enter roll number: "))
+        self.name = input("Enter student name: ")
+
+        self.sub1 = int(input("Enter subject 1 mark: "))
+        self.sub2 = int(input("Enter subject 2 mark: "))
+        self.sub3 = int(input("Enter subject 3 mark: "))
+        self.sub4 = int(input("Enter subject 4 mark: "))
+        self.sub5 = int(input("Enter subject 5 mark: "))
+
+
+    def displaydetails(self):
+
+        print("Student Roll Number:", self.rollno)
+        print("Student Name:", self.name)
+
+        print("Subject 1:", self.sub1)
+        print("Subject 2:", self.sub2)
+        print("Subject 3:", self.sub3)
+        print("Subject 4:", self.sub4)
+        print("Subject 5:", self.sub5)
+
+        print("Total Marks:", self.total)
+        print("Average Marks:", self.average)
+
+
+std1 = student()
+std1.getdetails()
+std1.displaydetails()
